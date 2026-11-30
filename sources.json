@@ -18,13 +18,13 @@
     "author": "VivaLaVent"
   },
   {
-    "id": "gtavi-unlockfps",
-    "repo": "HSgod/ps5-fpsunlocker-gta6",
-    "asset_pattern": "GTAVI*UnlockFPS*.elf",
-    "name": "GTAVI UnlockFPS",
-    "description": "Runtime patch that unlocks the 30 FPS cap in GTA VI (game version v01.002.001 only). Load it before starting the game.",
+    "id": "kstuff",
+    "repo": "EchoStretch/kstuff-ng",
+    "asset_pattern": "kstuff.elf",
+    "name": "kstuff",
+    "description": "Kernel patch payload for PS5 (kstuff-ng)",
     "category": "Utilities & Tools",
-    "author": "HSgod"
+    "author": "EchoStretch"
   },
   {
     "id": "vi-patch",
