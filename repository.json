@@ -41,19 +41,6 @@
       "source": "https://github.com/tsuramatsu1/apr-emu-updater"
     },
     {
-      "id": "gtavi-unlockfps",
-      "name": "GTAVI UnlockFPS",
-      "description": "Runtime patch that unlocks the 30 FPS cap in GTA VI (game version v01.002.001 only). Load it before starting the game.",
-      "category": "Utilities & Tools",
-      "author": "HSgod",
-      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
-      "filename": "GTAVI.UnlockFPS_v1.18.elf",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.18/GTAVI.UnlockFPS_v1.18.elf",
-      "version": "v1.18",
-      "last_update": "2026-11-28",
-      "checksum": "40f4d7ca51a641efaab82b9b16df72c4c1aef6e8e8e106cdbb982eb36fb5a95f"
-    },
-    {
       "id": "vi-patch",
       "name": "VI-Patch",
       "description": "Payload for Grand Theft Auto VI PS5 patches, including 60 FPS, 40 FPS, 1080p, weather fix, and other gameplay and visual fixes (game version 01.002.001 only)",
