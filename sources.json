@@ -27,6 +27,15 @@
     "author": "EchoStretch"
   },
   {
+    "id": "auto-baseps5",
+    "repo": "Swordpdf/ps5-mvfg",
+    "asset_pattern": "auto-baseps5.elf",
+    "name": "Auto BasePS5",
+    "description": "Frame generation payload for Grand Theft Auto VI on PS5",
+    "category": "Utilities & Tools",
+    "author": "Swordpdf"
+  },
+  {
     "id": "vi-patch",
     "repo": "ZiZc3/VI-Patch",
     "asset_pattern": "vi-patch.elf",
