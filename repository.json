@@ -48,10 +48,10 @@
       "author": "ZiZc3",
       "source": "https://github.com/ZiZc3/VI-Patch/releases",
       "filename": "vi-patch.elf",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.7.5/vi-patch.elf",
-      "version": "v1.7.5",
-      "last_update": "2026-11-30",
-      "checksum": "5482c22754c93d501d875e4a4f6608dd1659ec22399960d904dcd2ffa62afe1c"
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.8/vi-patch.elf",
+      "version": "v1.8",
+      "last_update": "2026-12-01",
+      "checksum": "d29cb6e283ec9a23baefe02696c6885bccea960e841141611678450d0ed64d06"
     },
     {
       "id": "kstuff",
