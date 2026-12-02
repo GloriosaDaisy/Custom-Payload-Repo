@@ -51,7 +51,7 @@
       "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9/vi-patch.elf",
       "version": "v1.9",
       "last_update": "2026-12-01",
-      "checksum": "1d35460f627b4b0865fa19ad12976a96f297b5ea3099d08174b76f0b5de5a9ac"
+      "checksum": "42d1d52c60ed69eb5b3e9470e4635f28bd6ab51d18975e0fa9d2dbb1c3e48994"
     },
     {
       "id": "kstuff",
@@ -61,10 +61,10 @@
       "author": "EchoStretch",
       "source": "https://github.com/EchoStretch/kstuff-ng/releases",
       "filename": "kstuff.elf",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf",
-      "version": "v1.00",
-      "last_update": "2026-11-30",
-      "checksum": "bcd6374418c96c1c52cee0bc2d1940e45d997e4ecd4f81ef032db65ca9aa195c"
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.02/kstuff.elf",
+      "version": "v1.02",
+      "last_update": "2026-12-02",
+      "checksum": "8c98e80dd2d8f36aadec31cfffc6cd11ca461e8fe5d12c14c4fc8d352d881b3c"
     },
     {
       "id": "auto-baseps5",
