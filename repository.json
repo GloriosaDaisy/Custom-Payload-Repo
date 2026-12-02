@@ -48,10 +48,10 @@
       "author": "ZiZc3",
       "source": "https://github.com/ZiZc3/VI-Patch/releases",
       "filename": "vi-patch.elf",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9/vi-patch.elf",
-      "version": "v1.9",
-      "last_update": "2026-12-01",
-      "checksum": "42d1d52c60ed69eb5b3e9470e4635f28bd6ab51d18975e0fa9d2dbb1c3e48994"
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.1/vi-patch.elf",
+      "version": "v1.9.1",
+      "last_update": "2026-12-02",
+      "checksum": "38334bccd19fa12fe86b430b41873c0c635ec558c51f3ff53f03a487fa48eb2b"
     },
     {
       "id": "kstuff",
@@ -74,10 +74,10 @@
       "author": "Swordpdf",
       "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
       "filename": "auto-baseps5.elf",
-      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.5.1/auto-baseps5.elf",
-      "version": "v0.5.1",
-      "last_update": "2026-12-01",
-      "checksum": "c4953dafd1d88e18df0a55b606d9177b4177f5838422706991467ec4fa79be20"
+      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.7/auto-baseps5.elf",
+      "version": "v0.7",
+      "last_update": "2026-12-02",
+      "checksum": "1c899dbab2fe525d15b5d98bbb2ca6e1769c480b2cc2e320a4c9db4f4dca8cfd"
     }
   ]
 }
