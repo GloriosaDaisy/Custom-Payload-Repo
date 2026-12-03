@@ -48,10 +48,10 @@
       "author": "ZiZc3",
       "source": "https://github.com/ZiZc3/VI-Patch/releases",
       "filename": "vi-patch.elf",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.1/vi-patch.elf",
-      "version": "v1.9.1",
-      "last_update": "2026-12-02",
-      "checksum": "38334bccd19fa12fe86b430b41873c0c635ec558c51f3ff53f03a487fa48eb2b"
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.2/vi-patch.elf",
+      "version": "v1.9.2",
+      "last_update": "2026-12-03",
+      "checksum": "5b03645fd5d0e152eca5b7cb4bb81b2ab3fa55af9f99ce4ed5082aeacc97ad05"
     },
     {
       "id": "kstuff",
@@ -61,10 +61,10 @@
       "author": "EchoStretch",
       "source": "https://github.com/EchoStretch/kstuff-ng/releases",
       "filename": "kstuff.elf",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.02/kstuff.elf",
-      "version": "v1.02",
-      "last_update": "2026-12-02",
-      "checksum": "8c98e80dd2d8f36aadec31cfffc6cd11ca461e8fe5d12c14c4fc8d352d881b3c"
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.03/kstuff.elf",
+      "version": "v1.03",
+      "last_update": "2026-12-03",
+      "checksum": "f14010100ae5eff5c198f28e66cbe93e5f00c6fc3a276036025ea1e414e3c701"
     },
     {
       "id": "auto-baseps5",
