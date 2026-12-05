@@ -48,10 +48,10 @@
       "author": "ZiZc3",
       "source": "https://github.com/ZiZc3/VI-Patch/releases",
       "filename": "vi-patch.elf",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.3/vi-patch.elf",
-      "version": "v1.9.3",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.4/vi-patch.elf",
+      "version": "v1.9.4",
       "last_update": "2026-12-04",
-      "checksum": "58eeca5798b58d480a256283c4814877fc721faddb09ea8dcdd4e72c6778785a"
+      "checksum": "83bad0e843b0e7c51c29f0db70717458ac89df8f65ba44a0af748b40432d84b3"
     },
     {
       "id": "kstuff",
@@ -61,10 +61,10 @@
       "author": "EchoStretch",
       "source": "https://github.com/EchoStretch/kstuff-ng/releases",
       "filename": "kstuff.elf",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.03/kstuff.elf",
-      "version": "v1.03",
-      "last_update": "2026-12-03",
-      "checksum": "f14010100ae5eff5c198f28e66cbe93e5f00c6fc3a276036025ea1e414e3c701"
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
+      "version": "v1.04",
+      "last_update": "2026-12-04",
+      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00"
     },
     {
       "id": "auto-baseps5",
@@ -78,6 +78,19 @@
       "version": "v0.8",
       "last_update": "2026-12-02",
       "checksum": "31599d196855e5ce5c8e1bf7ca1edb0b0296d5866d39f899d6e909d1985339d4"
+    },
+    {
+      "id": "auto-mvfg120",
+      "name": "Auto MVFG120",
+      "description": "Frame generation payload for Grand Theft Auto VI on PS5",
+      "category": "Utilities & Tools",
+      "author": "Swordpdf",
+      "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
+      "filename": "auto-mvfg120.elf",
+      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/auto-mvfg120.elf",
+      "version": "v0.9",
+      "last_update": "2026-12-04",
+      "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e"
     }
   ]
 }
