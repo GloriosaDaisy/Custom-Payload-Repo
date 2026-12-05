@@ -67,19 +67,6 @@
       "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00"
     },
     {
-      "id": "auto-baseps5",
-      "name": "Auto BasePS5",
-      "description": "Frame generation payload for Grand Theft Auto VI on PS5",
-      "category": "Utilities & Tools",
-      "author": "Swordpdf",
-      "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
-      "filename": "auto-baseps5.elf",
-      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.8/auto-baseps5.elf",
-      "version": "v0.8",
-      "last_update": "2026-12-02",
-      "checksum": "31599d196855e5ce5c8e1bf7ca1edb0b0296d5866d39f899d6e909d1985339d4"
-    },
-    {
       "id": "auto-mvfg120",
       "name": "Auto MVFG120",
       "description": "Frame generation payload for Grand Theft Auto VI on PS5",
