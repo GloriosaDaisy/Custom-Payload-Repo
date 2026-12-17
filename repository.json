@@ -21,11 +21,11 @@
       "category": "Loaders",
       "author": "VivaLaVent",
       "source": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases",
-      "filename": "bazzite-bootc-loader-v3.5.4.elf",
-      "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.4/bazzite-bootc-loader-v3.5.4.elf",
-      "version": "v3.5.4",
-      "last_update": "2026-12-13",
-      "checksum": "8af2cae7b106f715aad971796f61a8afb36eb8239cc041166ae8cc6bf94d8fcf"
+      "filename": "bazzite-bootc-loader-v3.5.10.elf",
+      "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.10/bazzite-bootc-loader-v3.5.10.elf",
+      "version": "v3.5.10",
+      "last_update": "2026-12-16",
+      "checksum": "6bc225ba4c9943d3425fad66269d5fe8f3d57bd62a5ba365e37473dcb9e23e99"
     },
     {
       "id": "apr-emu-updater-ampr-ng",
