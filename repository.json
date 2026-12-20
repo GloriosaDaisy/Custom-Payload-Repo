@@ -65,6 +65,19 @@
       "version": "v1.05",
       "last_update": "2026-12-16",
       "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf"
+    },
+    {
+      "id": "ps5-fg-ng",
+      "name": "PS5 FG-NG",
+      "description": "Frame generation payload for PS5",
+      "category": "Utilities & Tools",
+      "author": "Swordpdf",
+      "source": "https://github.com/Swordpdf/ps5-fgng/releases",
+      "filename": "ps5-fg-ng-1.0.0.elf",
+      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0.elf",
+      "version": "v1.0.0",
+      "last_update": "2026-12-19",
+      "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156"
     }
   ]
 }
