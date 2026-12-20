@@ -65,19 +65,6 @@
       "version": "v1.05",
       "last_update": "2026-12-16",
       "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf"
-    },
-    {
-      "id": "auto-mvfg120",
-      "name": "Auto MVFG120",
-      "description": "Frame generation payload for Grand Theft Auto VI on PS5",
-      "category": "Utilities & Tools",
-      "author": "Swordpdf",
-      "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
-      "filename": "auto-mvfg120.elf",
-      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/auto-mvfg120.elf",
-      "version": "v0.9",
-      "last_update": "2026-12-04",
-      "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e"
     }
   ]
 }
