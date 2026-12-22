@@ -78,6 +78,19 @@
       "version": "v1.0.0",
       "last_update": "2026-12-19",
       "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156"
+    },
+    {
+      "id": "leonida-ee",
+      "name": "Leonida Enhanced Edition",
+      "description": "Maintained Grand Theft Auto VI PS5 patch payload continuing VI-Patch, with in-game settings menu (game version 01.003.001 only)",
+      "category": "Utilities & Tools",
+      "author": "lowbit",
+      "source": "https://github.com/lowbit/leonida-enhanced-edition/releases",
+      "filename": "leonida-ee.elf",
+      "url": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v2.0.0/leonida-ee.elf",
+      "version": "v2.0.0",
+      "last_update": "2026-12-21",
+      "checksum": "01b240e7141895b72631754852315155d6854c3e8819138bb70f4e0091da18ea"
     }
   ]
 }
