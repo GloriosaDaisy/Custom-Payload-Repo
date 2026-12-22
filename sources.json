@@ -43,5 +43,14 @@
     "description": "Payload for Grand Theft Auto VI PS5 patches, including 60 FPS, 40 FPS, 1080p, weather fix, and other gameplay and visual fixes (game version 01.002.001 only)",
     "category": "Utilities & Tools",
     "author": "ZiZc3"
+  },
+  {
+    "id": "leonida-ee",
+    "repo": "lowbit/leonida-enhanced-edition",
+    "asset_pattern": "leonida-ee.elf",
+    "name": "Leonida Enhanced Edition",
+    "description": "Maintained Grand Theft Auto VI PS5 patch payload continuing VI-Patch, with in-game settings menu (game version 01.003.001 only)",
+    "category": "Utilities & Tools",
+    "author": "lowbit"
   }
 ]
