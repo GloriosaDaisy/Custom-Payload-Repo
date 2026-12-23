@@ -100,10 +100,10 @@
       "author": "GloriosaDaisy",
       "source": "https://github.com/GloriosaDaisy/Patch-Manager/releases",
       "filename": "Patch-Manager.elf",
-      "url": "https://github.com/GloriosaDaisy/Patch-Manager/releases/download/upstream-48007192576-mod-aee10940/Patch-Manager.elf",
-      "version": "upstream-48007192576-mod-aee10940",
+      "url": "https://github.com/GloriosaDaisy/Patch-Manager/releases/download/48007192576/Patch-Manager.elf",
+      "version": "48007192576",
       "last_update": "2026-12-23",
-      "checksum": "82a2c547f0b4c4141cbd10b93d9156ed37c8b6fbb9b94cbcdfe831e2ba87a923"
+      "checksum": "da391b0e27f03c5581055db9fe338bee4c07f3a35406411a526fd6d2c2524938"
     }
   ]
 }
