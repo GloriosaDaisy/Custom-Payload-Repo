@@ -91,6 +91,19 @@
       "version": "v2.1.1",
       "last_update": "2026-12-22",
       "checksum": "eca39e46897847851c2a880343b32d3bccae56c20e11d34de01fb8b6f505130a"
+    },
+    {
+      "id": "patch-manager",
+      "name": "Patch Manager",
+      "description": "Modded build of illusionyy's ps-patch-system with built-in patch updater",
+      "category": "Utilities & Tools",
+      "author": "GloriosaDaisy",
+      "source": "https://github.com/GloriosaDaisy/Patch-Manager/releases",
+      "filename": "Patch-Manager.elf",
+      "url": "https://github.com/GloriosaDaisy/Patch-Manager/releases/download/upstream-48007192576-mod-aee10940/Patch-Manager.elf",
+      "version": "upstream-48007192576-mod-aee10940",
+      "last_update": "2026-12-23",
+      "checksum": "82a2c547f0b4c4141cbd10b93d9156ed37c8b6fbb9b94cbcdfe831e2ba87a923"
     }
   ]
 }
