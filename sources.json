@@ -52,5 +52,14 @@
     "description": "Maintained Grand Theft Auto VI PS5 patch payload continuing VI-Patch, with in-game settings menu (game version 01.003.001 only)",
     "category": "Utilities & Tools",
     "author": "lowbit"
+  },
+  {
+    "id": "patch-manager",
+    "repo": "GloriosaDaisy/Patch-Manager",
+    "asset_pattern": "Patch-Manager.elf",
+    "name": "Patch Manager",
+    "description": "Modded build of illusionyy's ps-patch-system with built-in patch updater",
+    "category": "Utilities & Tools",
+    "author": "GloriosaDaisy"
   }
 ]
