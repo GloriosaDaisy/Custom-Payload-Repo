@@ -87,10 +87,10 @@
       "author": "lowbit",
       "source": "https://github.com/lowbit/leonida-enhanced-edition/releases",
       "filename": "leonida-ee.elf",
-      "url": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.0.1/leonida-ee.elf",
-      "version": "v3.0.1",
+      "url": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.1.0/leonida-ee.elf",
+      "version": "v3.1.0",
       "last_update": "2026-12-26",
-      "checksum": "ca63eb2fa6bec5249a664a4516e24b8929c6a9ddbb06f88543718c9a2439d6ff"
+      "checksum": "8d664af96c72a66228ac714c2a8296ce70a6ea7f7bd6a6ebf97afc019ff0edd6"
     },
     {
       "id": "patch-manager",
