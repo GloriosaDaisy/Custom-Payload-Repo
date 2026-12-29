@@ -21,11 +21,11 @@
       "category": "Loaders",
       "author": "VivaLaVent",
       "source": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases",
-      "filename": "bazzite-bootc-loader-v3.5.21.elf",
-      "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.21/bazzite-bootc-loader-v3.5.21.elf",
-      "version": "v3.5.21",
-      "last_update": "2026-12-23",
-      "checksum": "6bc225ba4c9943d3425fad66269d5fe8f3d57bd62a5ba365e37473dcb9e23e99"
+      "filename": "bazzite-bootc-loader-v3.5.24.elf",
+      "url": "https://github.com/VivaLaVent/ps5-bazzite-deck/releases/download/v3.5.24/bazzite-bootc-loader-v3.5.24.elf",
+      "version": "v3.5.24",
+      "last_update": "2026-12-28",
+      "checksum": "3062ae56dcb62d7b3309321d8a57aca45dcd9361e3b0e40b890001a7030ae23c"
     },
     {
       "id": "apr-emu-updater-ampr-ng",
@@ -87,10 +87,10 @@
       "author": "lowbit",
       "source": "https://github.com/lowbit/leonida-enhanced-edition/releases",
       "filename": "leonida-ee.elf",
-      "url": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.2.0/leonida-ee.elf",
-      "version": "v3.2.0",
-      "last_update": "2026-12-27",
-      "checksum": "a3afdfca31cf081b0ff9643d6f1944b264168854d8a22241ac92a454c801e14c"
+      "url": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.3.0/leonida-ee.elf",
+      "version": "v3.3.0",
+      "last_update": "2026-12-29",
+      "checksum": "2b5f722c35714040c2579df8f7e87d2df67335a590d17cfb5606489c7667d67c"
     },
     {
       "id": "patch-manager",
