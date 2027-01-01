@@ -73,11 +73,11 @@
       "category": "Utilities & Tools",
       "author": "Swordpdf",
       "source": "https://github.com/Swordpdf/ps5-fgng/releases",
-      "filename": "ps5-fg-ng-1.0.0.elf",
-      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0.elf",
-      "version": "v1.0.0",
-      "last_update": "2026-12-19",
-      "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156"
+      "filename": "ps5-fg-ng-1.0.1.elf",
+      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.1/ps5-fg-ng-1.0.1.elf",
+      "version": "v1.0.1",
+      "last_update": "2026-12-31",
+      "checksum": "b0c908816b1eb69a176b6e890b55debd07c4fa62d721468c072d7680b0b4ff22"
     },
     {
       "id": "leonida-ee",
